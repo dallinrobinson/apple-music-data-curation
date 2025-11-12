@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# Cache and build artifacts
+.ipynb_checkpoints/
+*.log
+*.csv
+*.json
+*.zip
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Mac junk
+.DS_Store
