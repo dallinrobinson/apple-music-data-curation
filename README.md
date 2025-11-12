@@ -1,4 +1,4 @@
-# Apple Music Top Songs — Data Curation (No API Key)
+# Apple Music Top Songs — Data Curation
 
 Curate an original dataset by combining **Apple Music RSS Top Songs** feeds across multiple countries. Built for STAT 386 data curation: 200+ observations, 5+ features, 1+ numeric.
 
